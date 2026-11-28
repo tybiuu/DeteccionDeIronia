@@ -1,0 +1,7 @@
+variante,familia,modelo,f1_macro_mean
+mx,ML,LR,0.6934187374204084
+mx,Transformers,RoBERTuito,0.75464370739521
+es,ML,HardVoting,0.730964389723672
+es,Transformers,RoBERTuito,0.7624078360877703
+cu,ML,HardVoting,0.6880861769982956
+cu,Transformers,RoBERTuito,0.7321785071223773
