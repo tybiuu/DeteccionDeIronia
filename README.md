@@ -1,4 +1,4 @@
-# Deteccion de sarcasmo
+# Deteccion de ironía
 
 Este proyecto usa `uv` para reproducir el entorno de Python.
 
